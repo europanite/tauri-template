@@ -3,7 +3,7 @@ name = "tauri_continuous_release_template"
 version = "0.1.0"
 description = "A Tauri continuous release template"
 authors = ["developer"]
-edition = "2026"
+edition = "2024"
 
 [lib]
 name = "tauri_continuous_release_template_lib"
