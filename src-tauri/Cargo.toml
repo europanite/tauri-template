@@ -2,8 +2,8 @@
 name = "tauri_continuous_release_template"
 version = "0.1.0"
 description = "A Tauri continuous release template"
-authors = ["Masaaki Ikeda"]
-edition = "2021"
+authors = ["developer"]
+edition = "2024"
 
 [lib]
 name = "tauri_continuous_release_template_lib"
